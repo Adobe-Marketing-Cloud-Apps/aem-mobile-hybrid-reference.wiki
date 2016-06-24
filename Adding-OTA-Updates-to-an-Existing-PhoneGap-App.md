@@ -1,0 +1,1 @@
+Placeholder page for steps on how to enable OTA with an existing PhoneGap app.
