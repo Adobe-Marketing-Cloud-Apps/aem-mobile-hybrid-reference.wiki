@@ -130,6 +130,19 @@ contentUpdater.isContentPackageUpdateAvailable(contentPackageName,
 
 Follow instructions in [README](https://github.com/Adobe-Marketing-Cloud-Apps/aem-mobile-hybrid-reference#import-hybrid-app-into-aem).
 
+The result of the import will be a new or updated app under `content/mobileapps`. The node name of the app used will
+be determined by values provided in the imported `config.xml`.
+
+### App Instance
+Every AEM App must include an app instance resource. This resource not only drives the appearance of the AEM Mobile dashboard but is also imperative 
+when it comes to constructing the final app source via content sync. Part of the role of an app instance is to include content required by an app that doesn't need to be authored in AEM. 
+This would include content such as HTML, CSS, JS and images.
+
+During an import an app instance resource will automatically be created with the name `shell`. 
+All of the imported content from the PhoneGap app will be located under this resource at: `/jcr:content/pge-app/app-content/phonegap`.
+
+Further customizations of the import process are also possible to suit specific requirements.
+
 ### Download PhoneGap app from AEM
 
 Downloading a previously imported PhoneGap app from AEM will include some additonal configuration files required by 
