@@ -141,6 +141,9 @@ This would include content such as HTML, CSS, JS and images.
 During an import an app instance resource will automatically be created with the name `shell`. 
 All of the imported content from the PhoneGap app will be located under this resource at: `/jcr:content/pge-app/app-content/phonegap`.
 
+An `appAssetPath` property will also be added to the app instance resource which indicates a location under `/content/dam`
+where app assets were imported to.
+
 Further customizations of the import process are also possible to suit specific requirements.
 
 ### Download PhoneGap app from AEM

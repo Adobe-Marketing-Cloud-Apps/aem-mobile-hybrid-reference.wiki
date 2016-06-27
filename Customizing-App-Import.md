@@ -17,32 +17,44 @@ Any Cordova project can be zipped and imported into AEM as long as a few convent
 
 ## Import Operation Configuration
 The upload operation used during an app import can be configured to suit specific requirements.
+
 *Persistent Identity*: com.adobe.cq.mobile.platform.impl.operations.MobileAssetUploadOperation
+
 ### Exclusion Pattern
 A regular expression to indicate what file patterns should be ignored during import.
 * eg. ^(__MACOSX.*)|(.*\.DS_Store)$
+
 ### Asset Mime Types
 A list of mime types that will be extracted to the app asset path instead of under the app instance.
 * eg. ["image/jpg", "image/jpeg", "image/png"]
 
 ## Config Extensions
 Some additional properties can optionally be added to the root config.xml element of a PhoneGap app to assist with the import process.
+
 *XML Namespace*: xmlns:cq="http://www.day.com/jcr/cq/1.0"
+
+eg. https://github.com/Adobe-Marketing-Cloud-Apps/aem-mobile-hybrid-reference/blob/master/hybrid-app/config.xml#L2
+
 ### App Name
 * the node name for the app's group
-* attribute name: cq:appName
-* default: app name or archive name
-* eg. 
+* attribute name: *cq:appName*
+* default: app name from config or archive file name
+* eg. `cq:appName="hybrid-reference-app"`
 
-Template Path
-cq:templatePath
-the path to the app template that should be used during app creation
-default: /libs/mobileapps/phonegap/templates/app-hybrid
-Asset Path
-cq:assetPath
-root DAM location to extract assets
-default: /content/dam/mobileapps
-Asset Title
-cq:assetTitle
-title to give DAM assets folder
-default: 
+### Template Path
+* the path to the app template that should be used during app creation
+* attribute name: *cq:templatePath*
+* default: `/libs/mobileapps/phonegap/templates/app-hybrid`
+* eg. `cq:templatePath="/apps/arumsey/mobileapps/templates/app-hybrid-custom"`
+
+### Asset Path
+* root DAM location to extract assets
+* attribute name: *cq:assetPath*
+* default: `/content/dam/mobileapps`
+* eg. `cq:assetPath="/content/dam/we-healthcare/tracker-application"`
+
+### Asset Title
+* title to give DAM assets folder
+* attribute name: *cq:assetTitle*
+* default: `<empty>`
+* eg. `cq:assetTitle="we.Tracker Assets"`
