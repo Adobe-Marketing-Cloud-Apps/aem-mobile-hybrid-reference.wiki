@@ -144,7 +144,7 @@ All of the imported content from the PhoneGap app will be located under this res
 An `appAssetPath` property will also be added to the app instance resource which indicates a location under `/content/dam`
 where app assets were imported to.
 
-Further customizations of the import process are also possible to suit specific requirements.
+Further [customizations](Customizing-App-Import) of the import process are also possible to suit specific requirements.
 
 ### Download PhoneGap app from AEM
 
