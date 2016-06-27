@@ -1,6 +1,13 @@
-Any Cordova project can be zipped and imported into AEM as long as a few conventions are followed.
+# Customizing Importing Apps into AEM
+
+The import process for existing PhoneGap apps provided by AEM Mobile can be customized to suit a variety of requirements.
+Before an import can even occur, however, an archive of the existing app must be created.
+
+Furthermore, while the import process is ideal for quickly bootstrapping an existing app in AEM, it is also possible to wrap
+an existing app in an [AEM content package](https://github.com/Adobe-Marketing-Cloud-Apps/aem-mobile-hybrid-reference/tree/master/aem-package/content-shell) to be included as part of a overall deployment strategy.
 
 ## Archive Format (ZIP)
+Any Cordova project can be zipped and imported into AEM as long as a few conventions are followed.
 
 * archive can contain any number of top level directories
   * eg. repo-name/branch/config.xml
